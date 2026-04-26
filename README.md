@@ -1,7 +1,7 @@
 # Project: Swap Curve Bootstrapping, Swaption Calibration & CMS Valuation
 
 A three-part quantitative finance project covering modern multi-curve fixed income
-methodology — from OIS/SOFR curve construction through SABR swaption calibration
+methodology - from OIS/SOFR curve construction through SABR swaption calibration
 to CMS convexity adjustment via static replication.
 
 ---
@@ -17,7 +17,7 @@ to CMS convexity adjustment via static replication.
 
 ---
 
-## Part 1 — Bootstrapping Swap Curves
+## Part 1 - Bootstrapping Swap Curves
 
 **P1.** LIBOR single-curve vs multi-curve (OIS-discounted) discount factors  
 **P2.** OIS (SOFR) discount curve — D_OIS(0, T) out to 50Y  
@@ -36,7 +36,7 @@ python part1_bootstrapping_swap_curves.py
 
 ---
 
-## Part 2 — Swaption Calibration (DD and SABR)
+## Part 2 - Swaption Calibration (DD and SABR)
 
 **P1.** Displaced-Diffusion calibration — σ and β per slice  
 **P2.** SABR calibration — α, ρ, ν per slice (β_CEV = 0.75 fixed)  
@@ -67,7 +67,7 @@ python part2_swaption_calibration.py
 
 ---
 
-## Part 3 — CMS Valuation via Static Replication
+## Part 3 - CMS Valuation via Static Replication
 
 **P1.** PV of CMS 10Y semi-annual leg (5-year term)  
 **P2.** PV of CMS 2Y quarterly leg (10-year term)  
